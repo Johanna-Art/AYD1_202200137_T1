@@ -5,8 +5,8 @@ const PORT = 3000;
 app.get('/', (req, res) => {
   res.json({
     nombre: "Johanna Pérez",
-    artista: "Dua Lipa",
-    cancion_favorita: "Training Season"
+    artista: "Matteo Bocelli",
+    album: "Enamorarse"
   });
 });
 
